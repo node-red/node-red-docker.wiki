@@ -1,57 +1,27 @@
-When a new version of Node-RED is published, updated Docker images need to built and pushed to Dockerhub. Using [Greenkeeper.io](greenkeeper.io) and [Dockerhub CI](https://docs.docker.com/docker-hub/builds/), the process is partially automated but requires a few manual steps.
+When a new version of Node-RED is published, updated Docker images need to built and pushed to Dockerhub. Using [Greenkeeper.io](greenkeeper.io) and [Travis CI](https://travis-ci.org/node-red/node-red-docker), the process is mostly automated but requires a few manual steps.
 
 setup
 --
 
 Greenkeeper monitors NPM dependencies for this project, using the packages listed in package.json. When a new Node-RED release is published to NPM, Greenkeeper sends a pull request with an updated package.json.
 
-Docker Hub's automated build process can re-build and publish Docker Hub images whenever the source repository changes. Configuring this to connect the master branch on Github with our Node-RED Docker organisation on Docker Hub, new Docker images will be published each time the Node-RED NPM module dependency version is updated.
+Travis CI's automated build process is [configured to build, test and publish](https://github.com/node-red/node-red-docker/blob/master/.travis.yml) Docker Hub images whenever the source repository changes.
 
-Greenkeeper.io ---> [node-red-docker:master](https://github.com/node-red/node-red-docker) ---> Dockerhub CI ---> [nodered/node-red-docker:master](https://hub.docker.com/r/nodered/node-red-docker/)
+Greenkeeper.io ---> [node-red-docker:master](https://github.com/node-red/node-red-docker) ---> Travis CI ---> [nodered/node-red-docker](https://hub.docker.com/r/nodered/node-red-docker/)
 
-_Unfortunately, due to limitations with Docker Hub's CI, additional image builds require manual steps to trigger re-building and publishing, instructions below..._
+_Unfortunately, due to limitations with Travis Hub's CI, the Raspberry Pi image build isn't supported on their platform._
 
 
-building master
+building latest & slim
 --
 
-* __Merge the Greenkeeper PR__. This is the only manual step required.
+* __Merge the Greenkeeper PR__.
 
-building small
--- 
-
-* __Ensure master has been updated__.
-
-* __Merge updated package.json from master to small__. Using a local copy of this repository, running the following Git commands. An automated build on Docker Hub is also configured for this branch.
-
-```
-$ git checkout master
-$ git pull upstream master
-$ git checkout small
-$ git checkout master package.json
-$ git commit -m "Node-RED version 0.X.Y"
-$ git push upstream small
-```
+* __Run version update script__. [This script](https://github.com/node-red/node-red-docker/blob/master/update.sh) will update the version references through the project. Commit this change to repository source to trigger the Travis CI builds.
 
 building rpi
 -- 
 
-* __Ensure master has been updated__.
+* __Ensure version has been updated as above__.
 
-* __Merge updated package.json from master to rpi__. Using a local copy of this repository, running the following Git commands. 
-
-```
-$ git checkout master
-$ git pull upstream master
-$ git checkout rpi
-$ git checkout master package.json
-$ git commit -m "Node-RED version 0.X.Y"
-$ git push upstream rpi
-```
-
-* __Build RPI image and publish to Docker Hub__. Docker Hub CI cannot build images for architectures other than x86.
-
-```
-$ docker build -t nodered/node-red-docker:rpi .
-$ docker push nodered/node-red-docker:rpi
-```
+* __Run RPI build script__. [This script](https://github.com/node-red/node-red-docker/blob/master/build-rpi.sh) will build the Docker image locally, test it works and push to Docker Hub.
