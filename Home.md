@@ -1,1 +1,1 @@
-Welcome to the node-red-docker wiki!
+Welcome to the Node-RED Docker wiki!
