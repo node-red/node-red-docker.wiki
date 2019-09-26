@@ -3,7 +3,7 @@ This makes it more easy to deploy in a multi architecture Docker environment. E.
 
 ## Tag Naming Convention
 
-The tag naming convention is `<node-red-version>-<node-version>-<image-type>-<architecture>`, where:
+The naming convention of tags is `<node-red-version>-<node-version>-<image-type>-<architecture>`, where:
 - `<node-red-version>` is the Node-RED version.
 - `<node-version>` is the Node JS version.
 - `<image-type>` is type of image and is optional, can be either _none_ or minimal.
