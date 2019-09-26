@@ -17,7 +17,7 @@ The naming convention of tags is
 The Node-RED images are based on [official Node JS Alpine Linux](https://hub.docker.com/_/node/) images to keep them as small as possible.
 Using Alpine Linux reduces the built image size, but removes standard dependencies that are required for native module compilation. If you want to add dependencies with native dependencies, extend the Node-RED image with the missing packages on running containers or build new images see [docker-custom](docker-custom/README.md).
 
-All images have bash, tzdata, nano, curl git and openssl tools pre-installed to support Node-REDs Projects feature.
+All images have `bash`, `tzdata`, `nano`, `curl` `git` and `openssl` tools pre-installed to support Node-REDs Projects feature.
 
 ## Image Variations
 
