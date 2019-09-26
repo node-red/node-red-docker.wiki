@@ -52,6 +52,8 @@ The following table shows the variation of provided Node-RED images.
 
 ## Manifest Lists
 
+With the support of Docker manifest list, there is no need to explicit add the tag for the architecture to use.
+
 The following table shows the provided Manifest Lists.
 
 | **Tag**                                | **Node-RED Base Image**                    |
@@ -77,5 +79,3 @@ The following table shows the provided Manifest Lists.
 |                                        | nodered/node-red:1.0-12-arm32v6-minimal    |
 |                                        | nodered/node-red:1.0-12-arm32v7-minimal    |
 |                                        | nodered/node-red:1.0-12-arm64v8-minimal    |
-
-With the support of Docker manifest list, there is no need to explicit add the tag for the architecture to use.
