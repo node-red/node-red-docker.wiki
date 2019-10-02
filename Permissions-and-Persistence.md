@@ -32,7 +32,6 @@ The above command creates the `node-red` directory and its sub-directory `data` 
 Make sure your host directory exists and is owned by a user with `1000:1000`. 
 ```
 ls -nal /home/ubuntu/node-red/data
-
 ```
 
 output example:
