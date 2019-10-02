@@ -21,7 +21,7 @@ output:
 uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu)...
 ```
 
-Creating the host directory with user `ubuntu` automatically inherits uid and gid from the user. Creating a directory is done by the following command:
+In this case creating the host directory with user `ubuntu` automatically inherits the correct uid and gid from the user. Creating a directory is done by the following command:
 
 ```
 mkdir -p /home/ubuntu/node-red/data
