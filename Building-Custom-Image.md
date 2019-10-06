@@ -69,7 +69,7 @@ Assume you want to build your own custom image with the following Python package
 - `adafruit-circuitpython-motorkit`
 - above packages require `python3-dev`
     
-1) Modify `scripts/install_devtools.sh` as follow:
+1) Modify `scripts/install_devtools.sh` as follows:
 
     ```
    #!/bin/bash
