@@ -19,10 +19,10 @@ Disadvantages of the native GPIO support are:
 `node-red-node-pi-gpiod` solves all these disadvantages. With `node-red-node-pi-gpiod` it is possible to interact with gpio's of multiple Raspberry Pi's from a single Node-RED container. 
 
 ### Quick Migration steps to `node-red-node-pi-gpiod`
-1. Install `node-red-node-pi-gpiod` through the Node-RED pallete
-2. Install `PiGPIOd daemon` on the Raspberry PI where you want to interact wit it's gpio's.
-3. Configure `node-red-node-pi-gpiod` to connect to `PiGPIOd daemon` (ip-address or hostname based)
-4. For existing flows: replace all native gpio nodes with `node-red-node-pi-gpiod`
+1. Install node-red-node-pi-gpiod through the Node-RED palette
+2. Install and run PiGPIOd daemon on the host Pi.
+3. Replace all native gpio nodes with pi gpiod nodes.
+4. Configure pi gpiod nodes to connect to PiGPIOd daemon. Often the host machine will have an IP 172.17.0.1 port 8888 - but not always. You can use `docker exec -it mynodered ip route show default | awk '/default/ {print $3}'` to check.
 
 For install instruction details - please refer to the `node-red-node-pi-gpiod` [README](https://github.com/node-red/node-red-nodes/tree/master/hardware/pigpiod#node-red-node-pi-gpiod)  
 

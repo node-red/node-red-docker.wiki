@@ -1,6 +1,6 @@
 <p>
-<img height="160" src="https://nodered.org/about/resources/media/node-red-icon-2.png">
-<img height="150" align="right" src="https://www.docker.com/sites/default/files/d8/2019-07/vertical-logo-monochromatic.png">
+<img height="160" src="https://nodered.org/about/resources/media/node-red-icon-2.png" alt="node-red-logo">
+<img height="150" src="https://www.docker.com/sites/default/files/d8/2019-07/vertical-logo-monochromatic.png" alt="docker-logo">
 </p>
 
 # Welcome to the Node-RED Docker wiki
