@@ -26,5 +26,16 @@ Disadvantages of the native GPIO support are:
 
 For install instruction details - please refer to the `node-red-node-pi-gpiod` [README](https://github.com/node-red/node-red-nodes/tree/master/hardware/pigpiod#node-red-node-pi-gpiod)  
 
-## arm32v6 vs arm32v7 vs arm64v8
-With manifest list support Docker automatically detects on which architecture your Docker runs and pulls the corresponding image for it. This means for Raspberry PI 1 and Zero it pulls `arm32v6` images and for Raspberry PI 2, 3 and 4 it pulls `arm32v7` images. Although Raspberry PI 3 and later have 64 bit instruction sets, their operating systems like [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) are 32 bit compiled and therefor Docker detects `arm32v7` instead of `arm64v8`.
+If you want to run gpiod in a container rather than on the host, then this project may help.
+
+Note: There is a contributed gpiod project that runs the gpiod in its own container rather than on the host if required.
+
+## arm32v6, arm32v7 and arm64v8
+With manifest list support Docker automatically detects on which architecture your Docker runs and pulls the corresponding image for it. This means for Raspberry PI 2, 3 and 4 it pulls `arm32v7` images. Although Raspberry PI 3 and later have 64 bit instruction sets, their operating systems like [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) are 32 bit compiled and therefor Docker detects `arm32v7` instead of `arm64v8`.
+
+Note: Currently there is a issue [#37647](https://github.com/moby/moby/issues/37647) in Docker's architecture detection that fails for Arm6 CPU - eg Raspberry Pi Zero or 1. For these devices you currently need to specify the full image tag, for example:
+
+```shell script
+docker run -it -p 1880:1880 --name mynodered nodered/node-red:1.0.2-10-minimal-arm32v6
+```
+

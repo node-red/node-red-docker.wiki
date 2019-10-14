@@ -25,28 +25,28 @@ The following table shows the variation of provided Node-RED images.
 
 | **Tag**                    |**Node**| **Arch** | **Python** |**Dev**| **Base Image**         |
 |----------------------------|--------|----------|------------|-------|------------------------|
-| 1.0-10-amd64               |   10   | amd64    |   2.x 3.x  |  yes  | amd64/node:10-alpine   |
-| 1.0-10-arm32v6             |   10   | arm32v6  |   2.x 3.x  |  yes  | arm32v6/node:10-alpine |
-| 1.0-10-arm32v7             |   10   | arm32v7  |   2.x 3.x  |  yes  | arm32v7/node:10-alpine |
-| 1.0-10-arm64v8             |   10   | arm64v8  |   2.x 3.x  |  yes  | arm64v8/node:10-alpine |
+| 1.0.2-10-amd64             |   10   | amd64    |   2.x 3.x  |  yes  | amd64/node:10-alpine   |
+| 1.0.2-10-arm32v6           |   10   | arm32v6  |   2.x 3.x  |  yes  | arm32v6/node:10-alpine |
+| 1.0.2-10-arm32v7           |   10   | arm32v7  |   2.x 3.x  |  yes  | arm32v7/node:10-alpine |
+| 1.0.2-10-arm64v8           |   10   | arm64v8  |   2.x 3.x  |  yes  | arm64v8/node:10-alpine |
 |                            |        |          |            |       |                        |
-| 1.0-10-minimal-amd64       |   10   | amd64    |     no     |  no   | amd64/node:10-alpine   |
-| 1.0-10-minimal-arm32v6     |   10   | arm32v6  |     no     |  no   | arm32v6/node:10-alpine |
-| 1.0-10-minimal-arm32v7     |   10   | arm32v7  |     no     |  no   | arm32v7/node:10-alpine |
-| 1.0-10-minimal-arm64v8     |   10   | arm64v8  |     no     |  no   | arm64v8/node:10-alpine |
+| 1.0.2-10-minimal-amd64     |   10   | amd64    |     no     |  no   | amd64/node:10-alpine   |
+| 1.0.2-10-minimal-arm32v6   |   10   | arm32v6  |     no     |  no   | arm32v6/node:10-alpine |
+| 1.0.2-10-minimal-arm32v7   |   10   | arm32v7  |     no     |  no   | arm32v7/node:10-alpine |
+| 1.0.2-10-minimal-arm64v8   |   10   | arm64v8  |     no     |  no   | arm64v8/node:10-alpine |
 
 
 | **Tag**                    |**Node**| **Arch** | **Python** |**Dev**| **Base Image**         |
 |----------------------------|--------|----------|------------|-------|------------------------|
-| 1.0-12-amd64               |   12   | amd64    |   2.x 3.x  |  yes  | amd64/node:12-alpine   |
-| 1.0-12-arm32v6             |   12   | arm32v6  |   2.x 3.x  |  yes  | arm32v6/node:12-alpine |
-| 1.0-12-arm32v7             |   12   | arm32v7  |   2.x 3.x  |  yes  | arm32v7/node:12-alpine |
-| 1.0-12-arm64v8             |   12   | arm64v8  |   2.x 3.x  |  yes  | arm64v8/node:12-alpine |
+| 1.0.2-12-amd64             |   12   | amd64    |   2.x 3.x  |  yes  | amd64/node:12-alpine   |
+| 1.0.2-12-arm32v6           |   12   | arm32v6  |   2.x 3.x  |  yes  | arm32v6/node:12-alpine |
+| 1.0.2-12-arm32v7           |   12   | arm32v7  |   2.x 3.x  |  yes  | arm32v7/node:12-alpine |
+| 1.0.2-12-arm64v8           |   12   | arm64v8  |   2.x 3.x  |  yes  | arm64v8/node:12-alpine |
 |                            |        |          |            |       |                        |
-| 1.0-12-minimal-amd64       |   12   | amd64    |     no     |  no   | amd64/node:12-alpine   |
-| 1.0-12-minimal-arm32v6     |   12   | arm32v6  |     no     |  no   | arm32v6/node:12-alpine |
-| 1.0-12-minimal-arm32v7     |   12   | arm32v7  |     no     |  no   | arm32v7/node:12-alpine |
-| 1.0-12-minimal-arm64v8     |   12   | arm64v8  |     no     |  no   | arm64v8/node:12-alpine |
+| 1.0.2-12-minimal-amd64     |   12   | amd64    |     no     |  no   | amd64/node:12-alpine   |
+| 1.0.2-12-minimal-arm32v6   |   12   | arm32v6  |     no     |  no   | arm32v6/node:12-alpine |
+| 1.0.2-12-minimal-arm32v7   |   12   | arm32v7  |     no     |  no   | arm32v7/node:12-alpine |
+| 1.0.2-12-minimal-arm64v8   |   12   | arm64v8  |     no     |  no   | arm64v8/node:12-alpine |
 
 
 
@@ -58,19 +58,19 @@ The following table shows the provided Manifest Lists.
 
 | **Tag**                                | **Node-RED Base Image**                    |
 |----------------------------------------|--------------------------------------------|
-| latest, 1.0,                           | nodered/node-red:1.0-10-amd64              |
-| latest-10, 1.0-10                      | nodered/node-red:1.0-10-arm32v6            |
+| latest, 1.0.2,                         | nodered/node-red:1.0-10-amd64              |
+| latest-10, 1.0.2-10                    | nodered/node-red:1.0-10-arm32v6            |
 |                                        | nodered/node-red:1.0-10-arm32v7            |
 |                                        | nodered/node-red:1.0-10-arm64v8            |
 |                                        |                                            |
-| latest-minimal, 0.20.8-minimal,        | nodered/node-red:1.0-10-amd64-minimal      |
-| latest-10-minimal, 0.20.8-10-minimal   | nodered/node-red:1.0-10-arm32v6-minimal    |
+| latest-minimal, 1.0.2-minimal,         | nodered/node-red:1.0-10-amd64-minimal      |
+| latest-10-minimal, 1.0.2-10-minimal    | nodered/node-red:1.0-10-arm32v6-minimal    |
 |                                        | nodered/node-red:1.0-10-arm32v7-minimal    |
 |                                        | nodered/node-red:1.0-10-arm64v8-minimal    |
 
 | **Tag**                                | **Node-RED Base Image**                    |
 |----------------------------------------|--------------------------------------------|
-| latest-12, 1.0-12                      | nodered/node-red:1.0-12-amd64              |
+| latest-12, 1.0.2-12                    | nodered/node-red:1.0-12-amd64              |
 |                                        | nodered/node-red:1.0-12-arm32v6            |
 |                                        | nodered/node-red:1.0-12-arm32v7            |
 |                                        | nodered/node-red:1.0-12-arm64v8            |
