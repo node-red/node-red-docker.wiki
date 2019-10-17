@@ -1,8 +1,7 @@
-# [under construction]
 
 This page describes specific information related to Raspberry PI and is intended for the Raspberry PI users, which uses Node-RED Docker images.
 
-# [BREAKING] 
+# v1.0 - BREAKING 
  - As per Node-RED version 1.0, native GPIO support has been dropped (see [native-gpio-support](https://github.com/node-red/node-red-docker/wiki/_new?wiki%5Bname%5D=_Sidebar#native-gpio-support)).
 
  - As per Node-RED version 1.0 and with manifest list support add, explicit tags for Raspberry PI are dropped. (see [Image-Variations-and-Manifest-Lists](https://github.com/node-red/node-red-docker/wiki/Image-Variations-and-Manifest-Lists#manifest-lists))
@@ -10,6 +9,7 @@ This page describes specific information related to Raspberry PI and is intended
 ## Native GPIO support
 
 The replacement for native GPIO is [node-red-node-pi-gpiod](https://github.com/node-red/node-red-nodes/tree/master/hardware/pigpiod).
+
 
 Disadvantages of the native GPIO support are:
 - Your Docker container needs to be deployed on the same Docker node/host on which you want to control the gpio's.
