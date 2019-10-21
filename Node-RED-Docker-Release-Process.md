@@ -18,7 +18,7 @@ The command should be one of the following forms:
 where `<KEYWORD>` is either `ci`, `travis`, `travis ci`, `travis-ci`, or `travisci`.
 
 For example:
-`[skip travis] Update README`
+`Update README [skip travis]`
 
 *) Greenkeeper monitors NPM dependencies for this project, using the packages listed in package.json. 
    When a new Node-RED release is published to NPM, Greenkeeper sends a pull request with an updated package.json.
@@ -37,7 +37,7 @@ There are two Node-RED Repositories available, resp. [nodered/node-red](https://
 ### Tag Version Naming Convention
  - A tag version should always start with a `v`, this triggers Travis CI to build the images and manifest lists and 
    publish them to Docker Hub.
- - When the tag contains only numbers, dots and/or dashes a stable release is assumed and images and manifest lists are published to [nodered/node-red](https://hub.docker.com/r/nodered/node-red).
+ - When the tag contains **only numbers, dots and/or dashes** a stable release is assumed and images and manifest lists are published to [nodered/node-red](https://hub.docker.com/r/nodered/node-red).
  - When the tag contains `beta` then images and manifest lists are tagged as `beta` and published to [nodered/node-red-dev](https://hub.docker.com/r/nodered/node-red-dev).
  - For all other tags images and manifest lists are tagged as `test` and published to [nodered/node-red-dev](https://hub.docker.com/r/nodered/node-red-dev).
  
@@ -46,7 +46,7 @@ Examples:
 | Github Tag  | Docker Hub Tag                                                                           | Repo                 |
 |-------------|------------------------------------------------------------------------------------------|----------------------|
 | v1.0.2      | - This tag does not contain characters, so a **stable** release is assumed.              | nodered/node-red     |
-|             | - images are tagged by its version `0.20.8` and manifest lists are tagged by `latest`    |                      |
+|             | - images are tagged by its version `v1.0.2` and manifest lists are tagged by `latest`    |                      |
 |             |                                                                                          |                      |
 | v1.0        | - This tag does not contain characters, so a **stable** release is assumed.              | nodered/node-red     |
 |             | - images are tagged by it's version `1.0` and manifest lists are tagged by `latest`      |                      |
@@ -55,7 +55,7 @@ Examples:
 |             | - images are tagged by it's version `1.0-test.1` and manifest lists are tagged by `test` |                      |
 |             |                                                                                          |                      |
 | v1.0-beta.4 | - This tag does contain `beta`, so a **beta** release is assumed.                        | nodered/node-red-dev |
-|             | - images are tagged by it's version `1.0-beta.1` and manifest lists are tagged by `beta` |                      |
+|             | - images are tagged by it's version `1.0-beta.4` and manifest lists are tagged by `beta` |                      |
 |             |                                                                                          |                      |
 | v1.0A       | - This tag does contain a character, so a **test** release is assumed.                   | nodered/node-red-dev |
 |             | - images are tagged by it's version `1.0A` and manifest lists are tagged by `test`       |                      |
@@ -72,6 +72,5 @@ The version of Node-RED in the `package.json` must contain `beta`.
 #### test
 The aim of `test` is to release a test version of Node-RED Docker images and manifest list, to test the images 
 and manifest lists. These images and manifest lists are far from stable and not advised to be used in a `production` 
-environment. `test` can be seen as `alpha`. Curious users can help test these images and manifest lists and raise 
-there issues on GitHub. 
+environment. `test` can be seen as `alpha`. Curious users can help test these images and manifest lists and raise their issues on GitHub. 
 The version of Node-RED in the `package.json` does not necessarily has to contain `beta`.
