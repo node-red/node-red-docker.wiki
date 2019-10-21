@@ -1,6 +1,8 @@
 # Build your own Docker image
 
-The docker-custom directory contains files you need to build your own images.
+The docker-custom directory contains files you need to build your own fully custom images.
+
+If you just want to add some nodes or containerise a simple project you may want to use a [[Quick Custom Image]].
 
 The follow steps describe in short which steps to take to build your own images.
 
