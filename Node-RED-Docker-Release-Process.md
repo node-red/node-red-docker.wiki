@@ -1,7 +1,7 @@
 This page describes the release process of the Node-RED Docker images and manifest list and is intended for the 
 maintainers of Node-RED Docker images.
 
-# GitHUb Actions CI
+# GitHub Actions CI
 For the build and publish process the Node-RED Docker project uses [GitHub Actions](https://docs.github.com/en/actions).
 This is triggered by tagging a new release.
 
