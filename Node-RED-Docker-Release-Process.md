@@ -1,28 +1,11 @@
 This page describes the release process of the Node-RED Docker images and manifest list and is intended for the 
 maintainers of Node-RED Docker images.
 
-# Travis CI
-For the build, test and publish process, the Node-RED Docker project uses 
-[Travis CI](https://travis-ci.org/node-red/node-red-docker). 
-Travis CI gets triggered by any changes to the GitHub repository (commits & PRs) independently of any branch. 
+# GitHUb Actions CI
+For the build and publish process the Node-RED Docker project uses [GitHub Actions](https://docs.github.com/en/actions).
+This is triggered by tagging a new release.
 
-When changes to the github repo are "detected" by Travis CI, automatically the build process starts. 
-All Node-RED images are being built locally on the Travis CI build server. 
-At this stage __nothing__ gets pushed to Node-REDs Docker Repo on Docker Hub.
-These changes can be done manually or by Greenkeeper*
-
-If you don’t want to run a build for a particular commit for any reason, you may instruct Travis CI to skip building 
-this commit via a command in the commit message.
-The command should be one of the following forms:
-`[<KEYWORD> skip]` or `[skip <KEYWORD>]`
-where `<KEYWORD>` is either `ci`, `travis`, `travis ci`, `travis-ci`, or `travisci`.
-
-For example:
-`Update README [skip travis]`
-
-*) Greenkeeper monitors NPM dependencies for this project, using the packages listed in package.json. 
-   When a new Node-RED release is published to NPM, Greenkeeper sends a pull request with an updated package.json.
-   Once the PR has been accepted and merged, Travis CI starts building the images
+When a new tag is created the GitHub Action will fire and build and publish the Docker containers to the Docker Hub.
 
 # Publishing to Docker Hub
 To publish Node-RED Docker images and associated manifest lists to Docker Hub a release must be created (manually) 
