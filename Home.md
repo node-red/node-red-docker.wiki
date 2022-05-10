@@ -4,7 +4,7 @@
 </p>
 
 # Welcome to the Node-RED Docker wiki
-This wiki describes how [Node-RED](https://nodered.org) can be run in a [Docker](https://www.docker.com) environment. It is assumed that some basic familiarity with Docker and the [Docker Command Line](https://docs.docker.com/engine/reference/commandline/cli/) are known. A good starting point can be found [here](https://softwarestorage.download/download.php?fid=1dc9c19b9415ffa7906f33ec0e69c6ac).
+This wiki describes how [Node-RED](https://nodered.org) can be run in a [Docker](https://www.docker.com) environment. It is assumed that some basic familiarity with Docker and the [Docker Command Line](https://docs.docker.com/engine/reference/commandline/cli/) are known. A good starting point can be found [here](https://docs.docker.com).
 
 ## Quick Start
 
